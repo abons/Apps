@@ -38,20 +38,24 @@ poster: "media/beasts/poster.jpg",
 
 ## 2. Web-demo's eventueel opnieuw opnemen
 
-De video's van Word Guesser, Woord Swiper, Woord Puzzel, Kinderwoordjes en e-charge zijn automatisch
-opgenomen in een headless browser. Ze werken, maar:
+De video's van Word Guesser, Woord Swiper, Woord Puzzel, Kinderwoordjes, Volleybal en e-charge zijn
+automatisch opgenomen in een headless browser (scripts in `tools/opname/`). Ze werken, maar:
 
 - [ ] **Kinderwoordjes**: in de opname wordt niets voorgelezen (de testbrowser heeft geen stem). Een
       opname op de telefoon, met geluid, laat beter zien hoe een peuter de app gebruikt.
-- [ ] **Alle andere kaartjes zijn verouderd**: de screenshots en video's van Word Guesser, Woord Swiper,
-      Woord Puzzel, Fast Lane, Kwelder, Beasts, Kinderwoordjes en Volleybal dateren van 2026-09-30
-      tot 2026-10-05 en komen niet meer overeen met de huidige apps. Alleen e-charge (met prijzen)
-      en DnDAI zijn op 2026-11-22 ververst. Maak ze opnieuw, per app, van de huidige versie. Web-apps:
-      `playwright-core` + de Chrome van de pc (`recordVideo`, 390x844), daarna de ffmpeg-regels uit sectie 1.
+- [ ] **Fast Lane, Kwelder en Beasts zijn verouderd**: hun screenshots dateren van 2026-09-30
+      tot 2026-10-05, en in hun repo's staat niets nieuwers (`docs/screenshots` daar is sindsdien niet
+      gewijzigd). Nieuwe beelden vragen een toestel of emulator; dit project heeft geen emulatorpoort,
+      dus dat loopt via een sessie in de app zelf. De rest is op 2026-12-11 ververst (zie `tools/opname/`).
+- [ ] **Woord Swiper en Woord Puzzel: de web-versie loopt achter op de broncode.** De live site is van
+      2026-09-04 resp. 2026-09-12; `web/src` in beide repo's is van eind oktober (toetsenbord, gids,
+      `nl-v2.txt`) en niet gepubliceerd. De video's tonen de live site. Na een publicatie opnieuw opnemen:
+      `node wf.mjs dry` + `node wf.mjs <woorden>`, idem `wp.mjs`.
 - [ ] Optioneel: opnemen op je eigen telefoon (schermopname van Android/iOS) voor een scherper beeld.
 
-- [ ] **Volleybal**: het kaartje toont screenshots; een korte opname van de app op je telefoon (team kiezen,
-      aanwezigheid doorgeven) maakt het levendiger.
+- [ ] **Volleybal**: het kaartje heeft sinds 2026-12-11 een video (team zoeken, aanwezigheid, uitslagen,
+      stand), opgenomen zonder groep. Wie er van het team komt (de groep met code) staat er dus niet in;
+      dat kan alleen met een echte groep, op je telefoon.
 
 ## 3. Welke apps horen erbij?
 
